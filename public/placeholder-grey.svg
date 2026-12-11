@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" fill="none">
+  <defs>
+    <linearGradient id="greyGrad" x1="0" y1="0" x2="500" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5E7EB" />
+      <stop offset="50%" stop-color="#D1D5DB" />
+      <stop offset="100%" stop-color="#C4C9D0" />
+    </linearGradient>
+    <radialGradient id="softShade" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#F3F4F6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#9CA3AF" stop-opacity="0.15" />
+    </radialGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#greyGrad)" />
+  <rect width="500" height="500" fill="url(#softShade)" />
+  <g transform="translate(190, 175)" stroke="#6B7280" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.75">
+    <rect x="8" y="16" width="104" height="88" rx="12" fill="#E5E7EB" fill-opacity="0.6" />
+    <circle cx="40" cy="46" r="10" />
+    <path d="M16 90 L44 62 L66 82 L84 66 L104 90" />
+  </g>
+  <text x="250" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="2" fill="#4B5563" opacity="0.8">
+    PRODUCT IMAGE
+  </text>
+</svg>

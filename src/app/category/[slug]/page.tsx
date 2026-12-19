@@ -8,9 +8,9 @@ import { ProductCard } from '@/components/product/ProductCard';
 import { ChevronRight, ArrowRight, ShieldCheck, Sparkles } from 'lucide-react';
 
 interface CategoryPageProps {
-  params: {
+  params: Promise<{
     slug: string;
-  };
+  }>;
 }
 
 export function generateStaticParams() {
@@ -22,8 +22,9 @@ export function generateStaticParams() {
   return Array.from(staticSlugs).map((slug) => ({ slug }));
 }
 
-export default function CategoryPage({ params }: CategoryPageProps) {
-  const category = getCategoryBySlug(params.slug);
+export default async function CategoryPage({ params }: CategoryPageProps) {
+  const { slug } = await params;
+  const category = getCategoryBySlug(slug);
 
   if (!category) {
     notFound();

@@ -4,9 +4,9 @@ import { products, getProductById, getRelatedProducts } from '@/data/products';
 import ProductDetailClient from './ProductDetailClient';
 
 interface ProductPageProps {
-  params: {
+  params: Promise<{
     id: string;
-  };
+  }>;
 }
 
 export function generateStaticParams() {
@@ -15,8 +15,9 @@ export function generateStaticParams() {
   }));
 }
 
-export default function ProductDetailPage({ params }: ProductPageProps) {
-  const product = getProductById(params.id);
+export default async function ProductDetailPage({ params }: ProductPageProps) {
+  const { id } = await params;
+  const product = getProductById(id);
 
   if (!product) {
     notFound();

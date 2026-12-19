@@ -62,17 +62,19 @@ export const FeaturedProducts: React.FC = () => {
 
           {/* Filter Pills with Touch Feedback */}
           <div className="flex flex-wrap items-center gap-2">
-            {[
-              { id: 'all', label: 'All Featured' },
-              { id: 'kitchen', label: 'Kitchen' },
-              { id: 'cleaning', label: 'Cleaning' },
-              { id: 'bath', label: 'Bath Accessories' },
-              { id: 'laundry', label: 'Laundry' },
-              { id: 'sprayers', label: 'Sprayers & Pumps' },
-            ].map((tab) => (
+            {(
+              [
+                { id: 'all', label: 'All Featured' },
+                { id: 'kitchen', label: 'Kitchen' },
+                { id: 'cleaning', label: 'Cleaning' },
+                { id: 'bath', label: 'Bath Accessories' },
+                { id: 'laundry', label: 'Laundry' },
+                { id: 'sprayers', label: 'Sprayers & Pumps' },
+              ] as const
+            ).map((tab) => (
               <button
                 key={tab.id}
-                onClick={() => setActiveTab(tab.id as any)}
+                onClick={() => setActiveTab(tab.id)}
                 className={`px-4 py-2 rounded-full text-xs font-bold transition-all duration-200 active:scale-95 cursor-pointer ${
                   activeTab === tab.id
                     ? 'bg-forest-900 text-white shadow-sm'

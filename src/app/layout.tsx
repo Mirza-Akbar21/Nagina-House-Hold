@@ -42,6 +42,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
+        suppressHydrationWarning
         className={`${inter.variable} ${dmSans.variable} ${lora.variable} min-h-screen flex flex-col font-body bg-[#FCFCFA] text-charcoal-900 antialiased selection:bg-[#153C32] selection:text-white overflow-x-hidden`}
       >
         <ScrollProgressBar />

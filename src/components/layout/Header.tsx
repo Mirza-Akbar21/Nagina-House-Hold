@@ -298,7 +298,7 @@ export const Header: React.FC = () => {
             >
               <button
                 onClick={() => setIsMegaMenuOpen(!isMegaMenuOpen)}
-                className={`flex items-center gap-1 transition-colors ${
+                className={`flex items-center gap-1 uppercase tracking-wider transition-colors ${
                   isMegaMenuOpen ? 'text-forest-900' : 'text-charcoal-800 hover:text-forest-900'
                 }`}
               >
